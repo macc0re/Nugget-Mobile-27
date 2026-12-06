@@ -50,6 +50,7 @@ if [ -d $BUILD_LOCATION ]; then
     # Add the necessary files
     echo "Adding application files"
     cp -r $APP_BUILD_FILES/*.png $BUILD_LOCATION
+    cp -r $APP_BUILD_FILES/*.jpg $BUILD_LOCATION
     cp -r $APP_BUILD_FILES/*.plist $BUILD_LOCATION
     cp -r "$APP_BUILD_FILES/Assets.car" "$BUILD_LOCATION/Assets.car"
     /usr/libexec/PlistBuddy -c "Set :CFBundleShortVersionString 3.0" "$BUILD_LOCATION/Info.plist"
