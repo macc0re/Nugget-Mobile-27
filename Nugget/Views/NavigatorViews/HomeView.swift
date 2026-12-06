@@ -140,9 +140,9 @@ struct HomeView: View {
                 // MARK: App Credits
                 Section {
                     // app credits
-                    LinkCell(imageName: "MacCore", url: "https://github.com/macc0re", title: "Mac.Core", contribution: "worse_query port • iOS 27 build", circle: true)
-                    LinkCell(imageName: "", url: "https://github.com/forcequitOS/", title: "ForcequitOS", contribution: "worse_query / bad_query", systemImage: false)
-                    LinkCell(imageName: "", url: "https://github.com/frs0n/GestaltEdit", title: "frs0n", contribution: "GestaltEdit", systemImage: false)
+                    LinkCell(imageName: "MacCore.jpg", url: "https://github.com/macc0re", title: "Mac.Core", contribution: "worse_query port • iOS 27 build", circle: true)
+                    LinkCell(imageName: "ForcequitOS.jpg", url: "https://github.com/forcequitOS/", title: "ForcequitOS", contribution: "worse_query / bad_query", circle: true)
+                    LinkCell(imageName: "frs0n.jpg", url: "https://github.com/frs0n/GestaltEdit", title: "frs0n", contribution: "GestaltEdit", circle: true)
                     LinkCell(imageName: "", url: "https://github.com/doronz88/pymobiledevice3", title: "pymobiledevice3", contribution: "pymobiledevice3", systemImage: false)
                     LinkCell(imageName: "disfordottie", url: "https://x.com/disfordottie", title: "disfordottie", contribution: "Some Global Flag Features", circle: true)
                     LinkCell(imageName: "f1shy-dev", url: "https://gist.github.com/f1shy-dev/23b4a78dc283edd30ae2b2e6429129b5#file-eligibility-plist", title: "f1shy-dev", contribution: "Old AI Enabler", circle: true)
@@ -233,12 +233,16 @@ struct HomeView: View {
                         Image(systemName: imageName)
                             .resizable()
                             .aspectRatio(contentMode: .fit)
-                    } else {
-                        if imageName != "" {
-                            Image(imageName)
+                    } else if imageName.hasSuffix(".jpg") || imageName.hasSuffix(".png") {
+                        if let image = UIImage(contentsOfFile: Bundle.main.bundlePath + "/" + imageName) {
+                            Image(uiImage: image)
                                 .resizable()
                                 .aspectRatio(contentMode: .fit)
                         }
+                    } else if imageName != "" {
+                        Image(imageName)
+                            .resizable()
+                            .aspectRatio(contentMode: .fit)
                     }
                 }
                 .cornerRadius(circle ? .infinity : 0)
