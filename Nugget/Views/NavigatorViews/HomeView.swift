@@ -140,11 +140,12 @@ struct HomeView: View {
                 // MARK: App Credits
                 Section {
                     // app credits
-                    LinkCell(imageName: "leminlimez", url: "https://x.com/leminlimez", title: "leminlimez", contribution: NSLocalizedString("Main Developer", comment: "leminlimez's contribution"), circle: true)
-                    LinkCell(imageName: "khanhduytran", url: "https://github.com/khanhduytran0/SparseBox", title: "khanhduytran0", contribution: "SparseBox", circle: true)
-                    LinkCell(imageName: "jjtech", url: "https://github.com/JJTech0130/TrollRestore", title: "JJTech0130", contribution: "Sparserestore", circle: true)
+                    LinkCell(imageName: "MacCore", url: "https://github.com/macc0re", title: "Mac.Core", contribution: "worse_query port • iOS 27 build", circle: true)
+                    LinkCell(imageName: "", url: "https://github.com/forcequitOS/", title: "ForcequitOS", contribution: "worse_query / bad_query", systemImage: false)
+                    LinkCell(imageName: "", url: "https://github.com/frs0n/GestaltEdit", title: "frs0n", contribution: "GestaltEdit", systemImage: false)
+                    LinkCell(imageName: "", url: "https://github.com/doronz88/pymobiledevice3", title: "pymobiledevice3", contribution: "pymobiledevice3", systemImage: false)
                     LinkCell(imageName: "disfordottie", url: "https://x.com/disfordottie", title: "disfordottie", contribution: "Some Global Flag Features", circle: true)
-                    LinkCell(imageName: "f1shy-dev", url: "https://gist.github.com/f1shy-dev/23b4a78dc283edd30ae2b2e6429129b5#file-eligibility-plist", title: "f1shy-dev", contribution: "AI Enabler", circle: true)
+                    LinkCell(imageName: "f1shy-dev", url: "https://gist.github.com/f1shy-dev/23b4a78dc283edd30ae2b2e6429129b5#file-eligibility-plist", title: "f1shy-dev", contribution: "Old AI Enabler", circle: true)
                     LinkCell(imageName: "app.gift", url: "https://sidestore.io/", title: "SideStore", contribution: "em_proxy and minimuxer", systemImage: true, circle: true)
                     LinkCell(imageName: "cable.connector", url: "https://libimobiledevice.org", title: "libimobiledevice", contribution: "Restore Library", systemImage: true, circle: true)
                 } header: {
