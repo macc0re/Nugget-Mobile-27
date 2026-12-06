@@ -7,9 +7,11 @@ This will not work on iOS 27.3 beta 2 or newer. Please do not make issues about 
 
 A `.mobiledevicepairing` file are required in order to use this. Read the [sections](#getting-your-mobiledevicepairing-file) below to see how to get those.
 
-This uses the worse_query exploit to write to files outside of the intended restore location, like mobilegestalt.
+> [!NOTE]
+> This uses the worse_query exploit to write to files outside of the intended restore location, like mobilegestalt.
 
-Note: I am not responsible if your device bootloops, use this software with caution. Please back up your data before using!
+> [!CAUTION]
+> I am not responsible if your device bootloops, use this software with caution. Please back up your data before using!
 
 ## Getting Your mobiledevicepairing File
 To get the pairing file, use the following steps:
@@ -19,7 +21,8 @@ To get the pairing file, use the following steps:
 3. Share the `.mobiledevicepairing` file to your iOS device
 4. Open the app and select the pairing file
 
-You should only have to do this once unless you lose the file and delete the app's data.
+> [!TIP]
+> You should only have to do this once unless you lose the file and delete the app's data.
 
 ## Credits
 - [ForcequitOS](https://github.com/forcequitOS/) for worse_query/[bad_query](https://github.com/forcequitOS/worse_query)
